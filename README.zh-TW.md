@@ -6,8 +6,9 @@
 
 ## 示範影片
 
-<!-- TODO：上傳 YouTube 後，把下一行換成 README.md 裡的影片連結格式 -->
-*影片完成後會放在這裡。*
+[![觀看示範影片（2 分鐘）](https://img.youtube.com/vi/URWHT-wZMgE/hqdefault.jpg)](https://youtu.be/URWHT-wZMgE)
+
+[在 YouTube 觀看示範影片](https://youtu.be/URWHT-wZMgE)（1 分 57 秒，英文字幕）。操作 App 的是真人聲音；App 的朗讀和後半段旁白是合成語音。
 
 ## 截圖
 
@@ -68,7 +69,9 @@
 
 ## 4. 結果
 
-**以下測試使用電腦合成的語音，真人測試之後會補上。**
+**除非另外註明，以下測試使用電腦合成的語音。**
+
+- **第一次真人測試**：一位中文使用者在一般房間裡，用翻譯模式說了 7 句中文，至少 3 句聽錯，翻譯也跟著錯。例如「花生」兩次被聽成「發生」，再說一次後才正確。表現明顯比合成語音差。波蘭文還沒有用真人測試。
 
 - **表現好的部分**：最近一次雜音與語音測試中，沒有雜音變成文字，30 個語音樣本全部辨識成功。另一項測試中，文法檢查改對 5 句錯誤的句子，6 句正確的都沒有誤改。
 - **還做不好的部分**：在吵雜環境小聲說「好」這類短字可能漏掉，因為很像雜音；發音相近的中文詞可能聽錯；聊天的波蘭文有時不夠自然；附近的電視或其他人的說話聲也可能被翻譯。
@@ -89,7 +92,7 @@
 
 ## 6. 使用的 AI 工具
 
-- **Claude Code**（Anthropic）：協助撰寫與測試程式，並製作架構圖、截圖和這份說明。
+- **Claude Code**（Anthropic）：協助撰寫與測試程式，並製作架構圖、截圖、這份說明，以及剪輯示範影片。
 
 ## 7. 參考資料
 
@@ -97,6 +100,6 @@
 - **文件**：[Web Speech API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API)、[AudioWorklet](https://developer.mozilla.org/en-US/docs/Web/API/AudioWorklet)
 - **模型與服務**：[高科 iAI](https://www.iai.nkust.edu.tw)。程式另有可選用的 [Soniox](https://soniox.com) 連線，尚未用真的金鑰測試。
 - **資料**：範例對話都是虛構的。
-- **聲音**：截圖、測試與 App 的朗讀都是 macOS 合成語音（Zosia 與美佳）。
+- **聲音**：App 的朗讀、截圖與大部分測試使用 macOS 合成語音（Zosia 與美佳）；影片後半段旁白是 macOS 的 Samantha；影片中的真人聲音是作者本人。
 - **圖片**：截圖來自本 App，架構圖用 Claude Code 製作。
 - **他人的程式**：[opencc-js](https://github.com/nk2028/opencc-js)（以套件使用）

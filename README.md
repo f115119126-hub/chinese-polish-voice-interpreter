@@ -6,10 +6,9 @@
 
 ## Demo Video
 
-<!-- TODO: after uploading to YouTube, replace the line below with this one (replace both VIDEO_IDs and the length):
-[![Watch the demo video (3 min)](https://img.youtube.com/vi/VIDEO_ID/hqdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
--->
-*The demo video will be added here.*
+[![Watch the demo video (2 min)](https://img.youtube.com/vi/URWHT-wZMgE/hqdefault.jpg)](https://youtu.be/URWHT-wZMgE)
+
+[Watch the demo on YouTube](https://youtu.be/URWHT-wZMgE) (1 min 57 s, English subtitles). The speaker using the app is real. The app's voices and the narration in the second half are synthetic.
 
 ## Screenshots
 
@@ -70,7 +69,9 @@ The browser listens to the microphone, cuts the sound into sentences and sends e
 
 ## 4. Results
 
-**These tests used synthetic (computer-made) voices. Tests with real speakers are still to be added.** <!-- TODO: test with real people, then replace this sentence with the result. -->
+**Unless noted, these tests used synthetic (computer-made) voices.**
+
+- **First try with a real speaker**: one Mandarin speaker said 7 Chinese sentences in Translate mode, in a normal room. At least 3 were misheard, so their Polish was wrong. For example, "花生" (peanut) was heard as "發生" (happen) twice; when the speaker repeated it, the app got it right. This is clearly worse than with synthetic voices. Polish has not been tested with a real speaker yet.
 
 - **What works well**: in the last noise and speech test, 0 noises became text and all 30 speech samples were recognised. In a separate check, the grammar model corrected 5 of 5 wrong sentences and left 6 of 6 correct ones alone.
 - **What does not work yet, and why**: a very short, quiet word such as "好" can be missed in a noisy room, because it looks like noise. Similar-sounding Chinese words can be misheard. The chat partner's Polish is sometimes unnatural. A TV or other people nearby can be translated too, because they are real voices.
@@ -91,7 +92,7 @@ At the top, **翻譯** is Translate mode and **聊天** is Chat mode. If there i
 
 ## 6. AI Tools Used
 
-- **Claude Code** (Anthropic): helped write and test the code, the architecture diagram, the screenshots and this README.
+- **Claude Code** (Anthropic): helped write and test the code, the architecture diagram, the screenshots, this README and the editing of the demo video.
 
 ## 7. References and Credits
 
@@ -99,6 +100,6 @@ At the top, **翻譯** is Translate mode and **聊天** is Chat mode. If there i
 - **Documentation**: [Web Speech API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API), [AudioWorklet](https://developer.mozilla.org/en-US/docs/Web/API/AudioWorklet)
 - **Models and services**: [NKUST iAI](https://www.iai.nkust.edu.tw) `Asr`, `Furen-std`, `Furen-max`, `Furen-large`. The code also has an optional connection to [Soniox](https://soniox.com), which has not been tested with a real key.
 - **Data**: all example conversations are made up.
-- **Voices**: the voices in the screenshots and tests, and the app's own speech, are synthetic macOS voices (Zosia and Meijia).
+- **Voices**: the app's own speech, and the voices in the screenshots and most tests, are synthetic macOS voices (Zosia and Meijia). The narration in the second half of the video is the macOS voice Samantha. The real voice in the video is the author's.
 - **Images**: screenshots of this app; the diagram was made with Claude Code.
 - **Code from others**: [opencc-js](https://github.com/nk2028/opencc-js), used as a package.
