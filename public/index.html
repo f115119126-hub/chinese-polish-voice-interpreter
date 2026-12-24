@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>中波對話翻譯</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <h1>中文 <span aria-hidden="true">⇄</span> <span lang="pl">Polski</span></h1>
+    <div id="mode" class="mode" role="group" aria-label="模式" hidden>
+      <button type="button" data-mode="translate" aria-pressed="true">翻譯</button>
+      <button type="button" data-mode="chat" aria-pressed="false">聊天</button>
+    </div>
+    <div class="options">
+      <label id="language-box" hidden>說話語言 <select id="language"><option value="">自動</option><option value="zh">中文</option><option value="pl">Polski</option></select></label>
+      <label><input type="checkbox" id="speak" checked> <span id="speak-label">朗讀譯文</span></label>
+      <label title="戴耳機時，朗讀中也能繼續收音"><input type="checkbox" id="headphones"> 我戴耳機</label>
+      <button id="copy" type="button">複製對話</button>
+      <button id="clear" type="button">清除</button>
+    </div>
+  </header>
+
+  <main id="scroll">
+    <section id="empty">
+      <p id="intro">按下開始，兩個人直接輪流說話。</p>
+      <p id="intro-pl" lang="pl">Proszę mówić po polsku.</p>
+      <div id="setup" hidden>
+        <p>還差一步：到 <a id="key-link" href="https://www.iai.nkust.edu.tw/apply" target="_blank" rel="noreferrer">高科 iAI</a>申請金鑰，貼進專案資料夾 <code>.env</code> 的 <code id="key-name">IAI_API_KEY=</code> 後面，存檔後重新整理。</p>
+        <button id="demo" type="button">先看示範</button>
+      </div>
+    </section>
+    <ol id="log"></ol>
+  </main>
+
+  <footer>
+    <p id="status" role="status">準備好了</p>
+    <button id="toggle" type="button"><span id="level" aria-hidden="true"></span><b id="toggle-label">開始</b></button>
+  </footer>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
